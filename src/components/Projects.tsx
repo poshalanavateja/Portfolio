@@ -36,10 +36,11 @@ const PROJECTS: Project[] = [
   },
   {
     index: "04",
-    title: "Deepfake Video Detection CNN",
+    title: "Relay · Internal Ticketing",
     description:
-      "EfficientNetB0-based classifier trained on Celeb-DF (v2) dataset with 88.5% validation accuracy & OpenCV preprocessing.",
-    stack: ["Python", "EfficientNetB0", "CNN", "OpenCV", "PyTorch"],
+      "File a defect, find its owner, and track the handoff.",
+    stack: ["React", "TypeScript", "Ticketing", "Workspace"],
+    liveUrl: "https://relay-production-bc91e9a8.up.railway.app/workspace",
   },
 ];
 
