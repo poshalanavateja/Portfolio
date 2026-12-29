@@ -18,6 +18,8 @@ const PROJECTS: Project[] = [
       "GDG Agentathon 2025: Multi-agent LLM system built with LangChain & FastAPI for automated clause-level procurement analysis.",
     stack: ["LangChain", "LangGraph", "FastAPI", "Gemini 2.0", "React"],
     flagship: true,
+    liveUrl: "https://poshalanavateja.github.io/Vendor-Bid-Evaluation-Ai/",
+    githubUrl: "https://github.com/poshalanavateja/Vendor-Bid-Evaluation-Ai",
   },
   {
     index: "02",
