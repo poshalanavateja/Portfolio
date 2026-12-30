@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="16" fill="#0e131f"/>
-  <path d="M21 23L13 32L21 41" stroke="#a3e635" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M43 23L51 32L43 41" stroke="#a3e635" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M35 18L29 46" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bridge" x1="17" y1="8" x2="47" y2="53" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A88BF4"/>
+      <stop offset=".55" stop-color="#86D1C4"/>
+      <stop offset="1" stop-color="#C8EF82"/>
+    </linearGradient>
+    <linearGradient id="right" x1="44" y1="10" x2="54" y2="53" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C7F394"/>
+      <stop offset="1" stop-color="#8BDDB4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0B1120"/>
+  <path d="m10 17 10-5v35l-10 5V17Z" fill="#9678E8"/>
+  <path d="m20 12 25 27v13L20 25V12Z" fill="url(#bridge)"/>
+  <path d="m45 17 10-5v35l-10 5V17Z" fill="url(#right)"/>
 </svg>

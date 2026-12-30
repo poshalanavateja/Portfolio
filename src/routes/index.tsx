@@ -5,6 +5,7 @@ import { Nav } from "@/components/Nav";
 import { Stack } from "@/components/Stack";
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
+import { Starfield } from "@/components/Starfield";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -18,14 +19,13 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Poshala Navateja" },
       {
         property: "og:description",
-        content: "AI focus assistant, multimodal Parkinson's prediction, and agentic research tooling.",
+        content:
+          "AI focus assistant, multimodal Parkinson's prediction, and agentic research tooling.",
       },
       { property: "og:url", content: "https://www.navateja.in/" },
       { property: "og:type", content: "website" },
     ],
-    links: [
-      { rel: "canonical", href: "https://www.navateja.in/" },
-    ],
+    links: [{ rel: "canonical", href: "https://www.navateja.in/" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -48,7 +48,8 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div id="top" className="min-h-screen bg-background scroll-smooth">
+    <div id="top" className="site-shell min-h-screen scroll-smooth">
+      <Starfield />
       <Nav />
       <main>
         <Hero />

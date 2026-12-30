@@ -1,34 +1,124 @@
+import { useState } from "react";
+import { Sparkles, Terminal, Compass } from "lucide-react";
 import { Reveal } from "./Reveal";
 
+type LensKey = "mindset" | "craft" | "next";
+
+const lenses: Record<
+  LensKey,
+  {
+    code: string;
+    label: string;
+    icon: typeof Sparkles;
+    headline: string;
+    detail: string;
+    signal: string;
+  }
+> = {
+  mindset: {
+    code: "01",
+    label: "Mindset",
+    icon: Sparkles,
+    headline: "AI meets useful product design.",
+    detail:
+      "I like turning complex multi-agent workflows and machine learning models into calm, intuitive tools people actually enjoy using.",
+    signal: "CURIOSITY → CLARITY",
+  },
+  craft: {
+    code: "02",
+    label: "Craft",
+    icon: Terminal,
+    headline: "End-to-end ownership, zero fluff.",
+    detail:
+      "Whether it’s training a multimodal classifier or wiring a responsive full-stack interface, I care about speed, reliability, and sharp details.",
+    signal: "PROTOTYPE → PRODUCTION",
+  },
+  next: {
+    code: "03",
+    label: "Next",
+    icon: Compass,
+    headline: "Ready to build with ambitious teams.",
+    detail:
+      "Looking for software engineering roles where I can ship high-impact AI systems, learn fast from sharp teammates, and own real outcomes.",
+    signal: "STATUS → OPEN TO ROLES",
+  },
+};
+
+const lensOrder: LensKey[] = ["mindset", "craft", "next"];
+
 export function About() {
+  const [activeLens, setActiveLens] = useState<LensKey>("mindset");
+  const current = lenses[activeLens];
+  const ActiveIcon = current.icon;
+
   return (
-    <section id="about" className="grain mx-auto w-full max-w-none px-6 py-24 sm:px-12 lg:px-16 sm:py-32">
-      <div className="grid gap-10 lg:grid-cols-12">
-        <Reveal className="lg:col-span-3">
-          <h2 className="font-mono text-xs tracking-widest text-muted-foreground uppercase">
-            About / Journey
+    <section id="about" className="about-section section-wrap">
+      <Reveal className="about-label">
+        <p className="eyebrow">03 / THE PERSON BEHIND THE WORK</p>
+      </Reveal>
+      <div className="about-layout">
+        <Reveal>
+          <h2>
+            Curious by nature.
+            <br />
+            <span className="gradient-text">Engineer by practice.</span>
           </h2>
+          <div className="about-facts">
+            <div>
+              <span>FOCUS</span>
+              <strong>AI · full stack · ML</strong>
+            </div>
+            <div>
+              <span>STATUS</span>
+              <strong>Open to engineering roles</strong>
+            </div>
+          </div>
         </Reveal>
-        <Reveal delay={80} className="lg:col-span-8 lg:col-start-5">
-          <p className="text-2xl leading-snug tracking-tight text-balance sm:text-3xl">
-            Software engineer building full-stack and machine learning applications engineered for real-world impact — from multi-agent AI systems to scalable production ecosystems.
-          </p>
-          <p className="mt-6 max-w-prose text-base leading-relaxed text-muted-foreground">
-            I am actively shipping high-performance projects across multi-agent LLM systems, multimodal ML models,
-            and full-stack web/mobile applications. Equipped with hands-on experience in building audit-ready tools
-            and commercial products, I am ready to join the software industry and contribute to high-growth engineering teams.
-          </p>
-          <ul className="mt-10 grid gap-4 font-mono text-xs text-muted-foreground sm:grid-cols-3">
-            <li className="border-t border-border pt-4">
-              <span className="block text-foreground">Education</span>Kakatiya Institute of Tech & Science (2022–2026)
-            </li>
-            <li className="border-t border-border pt-4">
-              <span className="block text-foreground">Focus</span>Multi-Agent AI · Full-Stack & ML Systems
-            </li>
-            <li className="border-t border-border pt-4">
-              <span className="block text-foreground">Availability</span>Open to Software Engineering Roles
-            </li>
-          </ul>
+
+        <Reveal delay={90} className="about-console-wrap">
+          <div className="about-console">
+            <div className="console-topbar">
+              <div className="console-dots" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </div>
+              <span className="console-file">navateja.profile</span>
+              <span className="console-live">
+                <i aria-hidden="true" />
+                AVAILABLE
+              </span>
+            </div>
+
+            <div className="console-tabs" role="tablist" aria-label="About perspectives">
+              {lensOrder.map((key) => {
+                const item = lenses[key];
+                const isActive = key === activeLens;
+                return (
+                  <button
+                    key={key}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    className={`console-tab ${isActive ? "is-active" : ""}`}
+                    onClick={() => setActiveLens(key)}
+                  >
+                    <span>{item.code}</span>
+                    {item.label}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="console-body" role="tabpanel">
+              <div className="console-badge">
+                <ActiveIcon size={14} />
+                <span>{current.signal}</span>
+              </div>
+              <h3>{current.headline}</h3>
+              <p>{current.detail}</p>
+            </div>
+          </div>
         </Reveal>
       </div>
     </section>

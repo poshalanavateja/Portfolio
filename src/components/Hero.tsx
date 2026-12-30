@@ -1,42 +1,34 @@
-import { MagneticButton } from "./MagneticButton";
-import { TerminalLine } from "./TerminalLine";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="grain relative mx-auto w-full max-w-none px-6 pt-28 pb-24 sm:px-12 lg:px-16 sm:pt-40 sm:pb-32">
-      <div className="grid gap-12 lg:grid-cols-12">
-        <div className="lg:col-span-9">
-          <p className="font-mono text-xs tracking-widest text-muted-foreground uppercase">
-            POSHALA NAVATEJA — software engineer
-          </p>
-          <h1 className="mt-8 text-[clamp(2.5rem,7vw,5.25rem)] leading-[0.98] font-semibold tracking-tight text-balance">
-            Software engineer building things that think
-            <span className="text-muted-foreground">
-              {" "}
-              — turning ideas into scalable AI-powered products.
-            </span>
-          </h1>
-          <div className="mt-10">
-            <TerminalLine />
-          </div>
-          <div className="mt-12 flex flex-wrap gap-4">
-            <MagneticButton href="#work">View Work</MagneticButton>
-            <MagneticButton href="#contact" variant="ghost">
-              Get in Touch
-            </MagneticButton>
-          </div>
+    <section className="hero" aria-labelledby="hero-title">
+      <div className="hero-glow hero-glow-violet" aria-hidden="true" />
+      <div className="hero-glow hero-glow-mint" aria-hidden="true" />
+      <div className="hero-content">
+        <p className="eyebrow hero-eyebrow">
+          <span className="status-dot" /> SOFTWARE ENGINEER · AI BUILDER
+        </p>
+        <h1 id="hero-title">
+          Building what’s
+          <br />
+          <span className="gradient-text">next</span> with code.
+        </h1>
+        <p className="hero-description">
+          I’m Poshala Navateja. I turn ambitious ideas into useful AI systems and polished digital
+          products — from the first prototype to the real world.
+        </p>
+        <div className="hero-actions">
+          <a className="button button-primary" href="#work">
+            Explore my work <ArrowUpRight size={20} />
+          </a>
+          <a className="button button-outline" href="#contact">
+            Get in touch <ArrowUpRight size={20} />
+          </a>
         </div>
-
-        <aside className="font-mono text-xs leading-relaxed text-muted-foreground lg:col-span-3 lg:pt-4">
-          <div className="border-t border-border pt-4">
-            <div className="text-foreground">focus</div>
-            <div className="mt-1">AI/ML · applied engineering · agentic systems</div>
-          </div>
-          <div className="mt-6 border-t border-border pt-4">
-            <div className="text-foreground">status</div>
-            <div className="mt-1">Open to work · Building scalable AI & software projects</div>
-          </div>
-        </aside>
+        <a className="scroll-cue" href="#work">
+          SCROLL TO EXPLORE <ArrowDown size={16} />
+        </a>
       </div>
     </section>
   );
