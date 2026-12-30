@@ -20,7 +20,7 @@ const projects: Project[] = [
     description:
       "A team of AI agents that analyzes procurement bids clause by clause, helping teams make faster, clearer decisions.",
     tags: ["LangChain", "LangGraph", "FastAPI", "React"],
-    projectUrl: "https://poshalanavateja.github.io/Vendor-Bid-Evaluation-Ai/",
+    projectUrl: "https://poshalanavateja-bidpilot-app-cr0k.onrender.com/projects",
     githubUrl: "https://github.com/poshalanavateja/Vendor-Bid-Evaluation-Ai",
     visual: "agents",
   },
