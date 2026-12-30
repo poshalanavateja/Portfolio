@@ -61,7 +61,7 @@ function ProjectVisual({ type }: { type: Project["visual"] }) {
     return (
       <div className="project-art art-agents">
         <img
-          src="/vendor-bid-bidpilot.png"
+          src="/images/vendor-bid-bidpilot.png"
           alt="BidPilot interface for comparing government requirements with vendor bids"
           width="2880"
           height="1620"
@@ -74,7 +74,7 @@ function ProjectVisual({ type }: { type: Project["visual"] }) {
     return (
       <div className="project-art art-food">
         <img
-          src="/zordr-logo.png"
+          src="/images/zordr-logo.png"
           alt="Zordr campus food ordering brand logo"
           width="512"
           height="512"
@@ -87,7 +87,7 @@ function ProjectVisual({ type }: { type: Project["visual"] }) {
     return (
       <div className="project-art art-health">
         <img
-          src="/parkinsons-neuropredict.jpg"
+          src="/images/parkinsons-neuropredict.jpg"
           alt="NeuroPredict interface for detecting Parkinson's early with AI"
           width="2000"
           height="1130"
@@ -99,7 +99,7 @@ function ProjectVisual({ type }: { type: Project["visual"] }) {
   return (
     <div className="project-art art-relay">
       <img
-        src="/relay-workspace.png"
+        src="/images/relay-workspace.png"
         alt="Relay workspace sign-in screen with green quality operations branding"
         width="1600"
         height="902"
